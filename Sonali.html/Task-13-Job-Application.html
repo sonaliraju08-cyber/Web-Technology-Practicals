@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <style>
+        body{
+            background-color:honeydew;
+            text-align:center;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        h1{
+            background-color: darkseagreen;
+            color:white;
+        }
+        h2{
+            color:teal
+        }
+        h3{
+            color:olivedrab;
+        }
+        input,select,textarea{
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+        button{
+            background-color: darkseagreen;
+            color:white;
+        }
+        p{
+            color:dimgray
+        }
+    </style>
+</head>
+<body>
+    <h1>Job Application Form</h1>
+    <h2>Apply for your Dream Job!</h2>
+    <p>Please fill in the details below to submit your application.</p>
+    <form>
+        <h3>Full Name</h3>
+        <input type="text">
+        <h3>Email</h3>
+        <input type="email">
+        <h3>Mobile Number</h3>
+        <input type="tel">
+        <h3>Date of Birth</h3>
+        <input type="date">
+        <h3>Gender</h3>
+        <input type="checkbox">Male
+        <input type="checkbox">Female
+        <input type="checkbox">Other
+        <h3>Job role</h3>
+        <select>
+            <option>Select Job Role</option>
+            <option>Security Analyst</option>
+            <option>Software Developer</option>
+            <option>Data Analyst</option>
+            <option>Web Developer</option>
+            <h3>Upload CV</h3>
+        </select>
+        <h3>Upload CV</h3>
+        <input type="file">
+        <h3>Self Introduction</h3>
+        <textarea rows="5"></textarea>
+        <br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <h2>Thank You</h2>
+    </form>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body{
+            background-color:peachpuff;
+            text-align:center;
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans',
+        }
+        h1{
+            background-color:plum;
+            color:white;
+        }
+        input[type="text"]{
+            border-radius:10px;
+            font-size:18px;
+            border:2px solid black;
+        }
+        input[type="date"]{
+            border-radius: 10px;
+            font-size:18px;
+            border:2px solid black;
+        }
+        input[type="tel"]{
+            border-radius: 10px;
+            font-size:18px;
+            border:2px solid black;
+        }
+        h2{
+            color:mediumvioletred;
+        }
+        h3{
+            color:saddlebrown;
+        }
+        button{
+            background-color:lightpink;
+            color:maroon;
+            border-radius:8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <h2>Welcome to Student Registration!</h2>
+    <p>Please enter your details below.</p>
+    <form>
+        <h3>First Name</h3>
+        <input type="text">
+        <h3>Last Name</h3>
+        <input type="text">
+        <h3>Date of Birth</h3>
+        <input type="date">
+        <h3>Phone Number</h3>
+        <input type="tel">
+        <h3>Roll Number</h3>
+        <input type="text">
+        <h3>Department</h3>
+        <select>
+            <option>Select Department</option>
+            <option>Cyber Security</option>
+            <option>Data Science</option>
+            <option>AIML</option>
+            <option>Core</option>
+        </select>
+        <br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    <h2>Thank You!</h2>
+</body>
+</html>
