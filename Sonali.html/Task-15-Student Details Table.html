@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details Table</title>
+    <style>
+        body{
+            background-color:mintcream;
+            text-align:center;
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+        }
+        h1{
+            background-color: powderblue;
+            color:midnightblue;
+            padding: 20px;
+        }
+        table{
+            margin:auto;
+            border-collapse: collapse;
+            width: 80%;
+            font-weight: bold;
+        }
+        th{
+            background-color: thistle;
+            color:indigo;
+            padding: 15px;
+            border: 1px solid lightsteelblue;
+        }
+        td{
+            padding:15px;
+            border:1px solid lightsteelblue;
+            color:darkslategray;
+        }
+        tr:nth-child(even){
+            background-color: aliceblue;
+        }
+        tr:nth-child(odd){
+            background-color: honeydew;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Details</h1>
+    <table>
+        <caption>College Student Information</caption>
+        <tr>
+            <th>Roll no</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Year</th>
+            <th>Mobile Number</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Sonali</td>
+            <td rowspan="2">CSE</td>
+            <td>3rd Year</td>
+            <td>7702022139</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Dileep</td>
+            <td>3rd Year</td>
+            <td>7569225647</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>Kavya</td>
+            <td rowspan="2">Cyber Security</td>
+            <td>3rd Year</td>
+            <td>9876543210</td>
+        </tr>
+        <tr>
+            <td>104</td>
+            <td>Ghana</td>
+            <td>3rd Year</td>
+            <td>7654321980</td>
+        </tr>
+        <tr>
+            <td>105</td>
+            <td>Samantha</td>
+            <td>Data Science</td>
+            <td>2nd Year</td>
+            <td>8765432109</td>
+        </tr>
+        <tr>
+            <td>106</td>
+            <td>Prabhas</td>
+            <td>ECE</td>
+            <td>2nd Year</td>
+            <td>6543210987</td>
+        </tr>
+    </table>
+</body>
+</html>

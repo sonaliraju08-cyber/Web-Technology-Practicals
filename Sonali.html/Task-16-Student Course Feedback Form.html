@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Feedback Form</title>
+    <style>
+        body{
+            background-color: MintCream;
+            text-align: center;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        h1{
+            background-color: powderblue;
+            color:midnightblue;
+            padding:20px;
+        }
+        h2{
+            color:mediumpurple
+        }
+        h3{
+            color:teal
+        }
+        input, select, textarea{
+            padding:10px;
+            border:1px solid lightsteelblue;
+            border: radius 8px;
+            font-size:16px;
+        }
+        button{
+            background-color: powderblue;
+            color:midnightblue;
+            padding:10px 25px;
+            border-radius: 8px;
+        }
+        p{
+            color:dimgray;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Course Feedback Form</h1>
+    <h2>Share Your Course Experience</h2>
+    <form>
+        <h3>Student Name</h3>
+        <input type="text">
+        <h3>Roll Number</h3>
+        <input type="text">
+        <h3>Department</h3>
+        <input type="text">
+        <h3>Semester</h3>
+        <select>
+            <option>Select Semester</option>
+            <option>1st Semester</option>
+            <option>2nd Semester</option>
+            <option>3rd Semester</option>
+            <option>4th Semester</option>
+            <option>5th Semester</option>
+            <option>6th Semester</option>
+            <option>7th Semester</option>
+            <option>8th Semester</option>
+        </select>
+        <h3>Course Name</h3>
+        <input type="text">
+        <h3>Faculty Name</h3>
+        <input type="text">
+        <h3>Course Feedback</h3>
+        <input type="radio"> Excellent
+        <input type="radio"> Good
+        <input type="radio"> Average
+        <input type="radio"> Poor
+        <h3>Teaching Methodology</h3>
+        <input type="checkbox"> PPT Presentation
+        <input type="checkbox"> Practical Session
+        <input type="checkbox"> Real Time Explanation
+        <input type="checkbox"> Group Discussion
+        <h3>Overall Rating</h3>
+        <select>
+            <option>Select Rating</option>
+            <option>1 - Poor</option>
+            <option>2 - Average</option>
+            <option>3 - Good</option>
+            <option>4 - Very Good</option>
+            <option>5 - Excellent</option>
+        </select>
+        <h3>What did you like most about the course?</h3>
+        <textarea rows="4" cols="35"></textarea>
+        <h3>What improvement would you suggest?</h3>
+        <textarea rows="4" cols="35"></textarea>
+        <br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    <h2>Thank You for Your Feedback!</h2>
+</body>
+</html>
